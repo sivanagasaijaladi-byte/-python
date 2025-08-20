@@ -1,0 +1,31 @@
+# -python
+#program to print quadratic equations 
+a = int(input("enter a value :"))
+b = int(input("enter b value :"))
+c = int(input("enter c value :"))
+d = ((b**2)-4*a*c)
+root1 = (-b + ((d)**(1/2)))/2*a
+root2 = (-b - ((d)**(1/2)))/2*a
+print("root 1 : ",root1)
+print("root 2 : ",root2)
+<img width="183" height="132" alt="image" src="https://github.com/user-attachments/assets/dd6f86f1-2cc7-4d3f-a5ef-118cb2d1a0ad" />
+
+
+#program to convert celcius to farhen and kelvin
+celcius = int(input("Enter celcius value : "))
+farhen= celcius*(9/5)+32
+kelvin = 273 +celcius
+print("farhen value :",farhen)
+print("Kelvin value : ",kelvin)
+<img width="237" height="102" alt="image" src="https://github.com/user-attachments/assets/b33e4a49-56e6-4773-8867-6d31644112f0" />
+
+
+#program to print leap year or not
+num = int(input("Enter the year : " ))
+if num%4==0 :
+    if num%400==0 or num%100!=0:
+        print("leap year")
+    else:
+        print("not year")
+else :
+    print("not leap")
