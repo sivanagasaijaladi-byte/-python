@@ -1,0 +1,22 @@
+num1 = int(input("Enter a value : "))
+num2 = int(input("Enter a value : "))
+s = num1+num2
+h = num1-num2
+i = num1*num2
+print(s)
+print(h)
+print(i)
+
+
+
+num= int(input("Enter a value : "))
+
+for i in range(1, num+1):
+    print(i ,end ="" )
+
+
+num = int(input("Enter a value : "))
+for i in range(0,num):
+    s= i*i
+    print(s)
+
